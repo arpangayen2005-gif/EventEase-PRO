@@ -1,0 +1,25 @@
+ .env
+/vendor/
+/storage/logs/*
+# Secrets and local configuration
+.env
+.env.*
+config/config.php
+
+# Database backups containing personal/test records
+*.sql.zip
+database/full_backup.sql
+database/backup.sql
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

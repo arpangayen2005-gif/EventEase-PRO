@@ -1,0 +1,1 @@
+</main><footer><div class="wrap foot"><strong>EventEase PRO</strong><span>Discover more. Experience together.</span><span>© <?= date('Y') ?> EventEase</span></div></footer><script src="<?= url('assets/js/app.js') ?>"></script></body></html>
